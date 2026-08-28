@@ -39,4 +39,5 @@ def play_hangman():
     if attempts == 0:
         print(f'\nGame over! The word was "{word}".')
 
-play_hangman()# CodeAlpha_ProjectName
+play_hangman()
+# CodeAlpha_ProjectName
